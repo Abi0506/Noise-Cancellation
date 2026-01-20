@@ -1,0 +1,10 @@
+# install dependencies with the command: pip install -r requirements.txt
+
+numpy
+torch
+torchaudio
+librosa
+soundfile
+noisereduce
+sounddevice
+scipy
